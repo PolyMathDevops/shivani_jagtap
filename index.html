@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shivani V. Jagtap | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Portfolio<span></span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">CV</a>
+      <a href="#contact" class="nav-cta">Contact Me</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <img src="sj.jpeg" alt="Shivani V. Jagtap" class="profile-img">
+      <h1>Shivani V. Jagtap</h1>
+      <h2>DevOps Engineer • Platform Specialist • Azure SME</h2>
+      <p>
+“6+ years in engineering reliability, not just delivery.
+From pipelines to production — I design systems that are resilient by default.
+Now levelling up with AI and mastering prompt engineering to build smarter, future-ready solutions.
+Dive into my portfolio to see it in action.”
+</p>
+  </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">Technical Expertise</h2>
+      <p class="section-intro">
+      Delivering fast and safe deployments with the adaptability to work across any stack—from open source ecosystems to enterprise solutions.
+      </p>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>DevOps & Cloud</h4>
+          <div class="tags">
+            <span>Azure DevOps</span><span>CI/CD</span><span>GitHub Actions</span><span>Jenkins</span><span>Azure</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Containers</h4>
+          <div class="tags">
+            <span>Kubernetes</span><span>Docker</span><span>OpenShift</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Automation (IaC)</h4>
+          <div class="tags">
+            <span>Ansible</span><span>Terraform</span><span>Bash</span><span>Python</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Observability</h4>
+          <div class="tags">
+            <span>Prometheus</span><span>Grafana</span><span>Splunk</span>
+          </div>
+        </div>
+
+<div class="skill-group">
+  <h4>AI & MLOps</h4>
+  <div class="tags">
+    <span>Prompt Engineering</span> <span>MLOps Pipelines</span>
+  </div>
+</div>
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Selected Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-info">
+            <h3>AI-Augmented Observability Dashboard</h3>
+            <p>Successfully delivered 5+ production-ready monitoring panels in a single day. This "AI-First" approach reduced manual coding time by 70% while ensuring 100% logic accuracy for critical system "pulses."</p>
+            <small>Splunk • Github Copilot</small>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-info">
+            <h3>AI-Powered DevOps Automation (OpenAI PoC)</h3>
+            <p>Led a Proof of Concept integrating OpenAI capabilities into DevOps workflows by provisioning Azure AI Services through automated GitHub Actions pipelines. Designed and implemented end-to-end CI/CD for seamless, scalable deployments, reducing manual provisioning effort by ~60% and accelerating AI feature integration across environments.</p>
+            <small>Azure K8s • Github Actions• • Azure AI services• CICD</small>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-info">
+            <h3>Personal Project – Prompt Engineering for Productivity & Development</h3>
+            <p>Built a structured library of advanced prompts templates to streamline software development and deployment workflows.
+Includes prompts for code generation, debugging, DevOps automation, and system design — along with frameworks for productivity and life optimization.
+Emphasis on reusable, scalable prompt patterns to enhance efficiency and reduce cognitive load</p>
+            <small>Prompt Engineering</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" class="section">
+    <div class="container cv-box">
+      <h2>Ready to see the full scope?</h2>
+      <p>Download my detailed CV for a deep dive into my professional journey.</p>
+      <a href="shivanijagtap.pdf" class="btn-primary" download>Download CV</a>
+    </div>
+  </section>
+
+<!-- <section id="contact" class="section">
+  <div class="container">
+    <h2 class="section-title">Get In Touch</h2>
+    <form class="contact-form" onsubmit="sendEmail(event)">
+      <input type="text" id="senderName" placeholder="Name" required>
+      <input type="email" id="senderEmail" placeholder="Your Email" required>
+      <textarea id="senderMessage" placeholder="Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section> -->
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<section id="contact" class="section">
+  <div class="container">
+    <h2 class="section-title">Get In Touch</h2>
+    <form id="contact-form" class="contact-form">
+      <input type="text" name="from_name" id="senderName" placeholder="Name" required>
+      
+      <input type="email" name="from_email" id="senderEmail" placeholder="Your Email" required>
+      
+      <textarea name="message" id="senderMessage" placeholder="Message" rows="5" required></textarea>
+      
+      <button type="submit" id="submit-btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+  <footer>
+    <p>&copy; 2026 Shivani V. Jagtap | DevOps & AI Specialist</p>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>

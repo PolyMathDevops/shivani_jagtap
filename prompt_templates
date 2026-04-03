@@ -1,0 +1,13 @@
+“You have an idea. Use AI to turn it into a website.”
+
+Prompt Example:
+
+Portfolio Website
+
+"Create a modern, clean, and mobile-friendly personal portfolio website. The design should be neat, with a decent blue color theme and no animations or hover effects. Include the following well-structured sections:
+Hero Section: My name, professional title, tagline, and professional image. 
+About Me: A short bio describing my professional background and skills. 
+Projects / Showcase Section: Cards or grid layout to showcase my projects with title, description, and tech stack. 
+CV / Resume Section: Section with a downloadable CV button and space for CV description. 
+Contact Section: Email, social links, and optionally a simple contact form. 
+Footer: Minimal, clean, and consistent with the theme.Ensure the layout is fully responsive, structured with semantic HTML, easy to maintain, and easy to replace content. Focus on clarity, spacing, and professional readability. Avoid animations or hover effects. Components should be simple, clearly separated, and consistent in style. Use a blue-toned palette with shades for sections and accents, keeping it visually professional. Keep typography legible and sections logically organized."
